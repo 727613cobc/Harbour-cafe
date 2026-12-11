@@ -1,0 +1,125 @@
+body{
+
+    margin: 0px;
+    font-family: sans-serif;
+    color: black;
+    background-color: rgba(255, 235, 205, 0.288);
+    line-height: 1.6;
+}
+
+main{
+    max-width: 800px;
+    padding: 24px;
+    margin: 0px;
+
+}
+/* Header and navigation Bar */
+
+.hero-image{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+header{
+    background-color: #B77466;
+    color: #FFE1AF;
+    padding: 24px;
+    text-align: center;
+}
+
+section{
+    background-color: #B77466;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+}
+/* Menu page */
+
+.menu-card{
+    background-color: khaki;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+
+/* Contact Page */
+
+button{
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: rgb(214, 198, 108);
+    color:black;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.button{
+    display: inline-block;
+    background:rgb(233, 108, 6)
+    color #FFE1AF;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+
+form{
+    max-width: 500px;
+    margin:0;
+    padding: 24px;
+    background-color: #B77466;
+    border-radius: 8px;
+}
+
+form label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+form input,
+form textarea{
+    display: block;
+    box-sizing: border-box;
+    width:100%;
+    margin: 20px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.menu-card {
+    background: hsl(35, 55%, 96%);
+    padding: 16px;
+    border-radius: 12px;
+    min-width: 0;
+    }
+    .price {
+    font-weight: bold;
+    color: #000000;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 800px){
+    .menu-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 600px){
+    .menu-grid{
+        grid-template-columns: repeat(1fr);
+    }
+}
+
